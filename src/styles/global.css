@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #F8F8F8;
+    color: #1f2937;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+  ::selection {
+    @apply bg-[#E07B2A] text-white;
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+  
+  .card-base {
+    @apply bg-white rounded-2xl md:rounded-3xl border border-gray-100 shadow-sm;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+  }
+  
+  .btn-base {
+    @apply inline-flex items-center justify-center gap-2 font-bold transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 active:shadow-sm;
+  }
+  
+  .btn-accent {
+    @apply btn-base bg-[#E07B2A] hover:bg-[#c96c22] text-white rounded-xl;
+  }
+
+  .btn-primary {
+    @apply btn-base bg-[#2D7D6F] hover:bg-[#25685c] text-white rounded-xl;
+  }
+  
+  .btn-outline {
+    @apply btn-base bg-transparent border-2 border-[#2D7D6F] text-[#2D7D6F] hover:bg-slate-50 rounded-xl;
+  }
+  
+  .btn-wa {
+    @apply btn-base bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-xl;
+  }
+}
